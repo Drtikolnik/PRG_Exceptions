@@ -54,6 +54,16 @@ public class KvadratickaRovnice {
         }
 //------
 
+
+
+
+
+
+
+
+
+
+
 if (axx==0){
     if((bx==0)&&(c==0)) {
         System.out.println("Výsledek je nekonečno");

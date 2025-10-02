@@ -5,10 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bac9acff-b424-4841-9880-e87b17a76407" name="Changes" comment="OwO">
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/KvadratickaRovnice.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/LinearniRovnice.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/KvadratickaRovniceClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Main2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Vyjimky.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/KvadratickaRovnice.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/KvadratickaRovnice.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,7 +35,7 @@
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
     "url": "https://github.com/Drtikolnik/PRG_Exceptions.git",
-    "accountId": "320ebf58-aebd-46b3-be6d-0422a221c2ca"
+    "accountId": "d5c93d49-e57f-4a6d-ac2c-8ad8a9b89a99"
   }
 }]]></component>
   <component name="ProjectColorInfo">{
@@ -49,8 +50,10 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.Kalkulacka.executor": "Run",
+    "Application.KvadratickaRovnice.executor": "Run",
     "Application.LinearniRovnice.executor": "Run",
     "Application.Main.executor": "Run",
+    "Application.Main2.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
@@ -82,6 +85,7 @@
       <updated>1758187148106</updated>
       <workItem from="1758187149188" duration="4097000" />
       <workItem from="1758790184386" duration="4447000" />
+      <workItem from="1759395805794" duration="3254000" />
     </task>
     <task id="LOCAL-00001" summary="OwO">
       <option name="closed" value="true" />
