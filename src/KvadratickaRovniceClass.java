@@ -8,11 +8,7 @@ public class KvadratickaRovniceClass {
     private double axx = 0;
     private double bx = 0;
     private double c = 0;
-    private double D = 0;
-    private double x1 = 0;
-    private double x2 = 0;
-    private double vysledek = 0;
-    ArrayList x12 = new ArrayList();
+    ArrayList vysledky = new ArrayList();
 
     public KvadratickaRovniceClass() {
         System.out.println("ZADEJ ČÍSLO ax ***pwosím bez x jinak se to wozbije D:       dekwujuu :3");
@@ -32,21 +28,17 @@ public class KvadratickaRovniceClass {
 
 
 
-    public double vypoctiPokudLinearni() throws Vyjimky{
+    public ArrayList vypoctiPokudLinearni() throws Vyjimky{
         if (axx == 0) {
             if ((bx == 0) && (c == 0)) {
                 throw new Vyjimky("Vše je rovno nule - Výsledek je nekonečno");
             } else if (bx == 0) {
                 throw new Vyjimky("axx a bx jsou rovny nule - Rovnice nemá řešení");
             } else {
-                vysledek = (bx * (-1) / c);
+                vysledky.add(-c/bx);
             }
         }
-        return vysledek;
-    }
-
-    public void vypisVysledekLinearni() throws Vyjimky{
-        System.out.println("Tato rovnice je lineární, výsledek je: " + vysledek);
+        return vysledky;
     }
 
 
@@ -55,26 +47,26 @@ public class KvadratickaRovniceClass {
 
 
 
-    public double vypoctiD() throws Vyjimky{
-        D = ((bx * bx) - (4 * axx * c));
-        if(D < 0){
-            throw new Vyjimky("D je záporný - rovince nemá řešení");
+    public ArrayList vypocti() throws Vyjimky{
+        if (axx != 0) {
+            double D = ((bx * bx) - (4 * axx * c));
+            if(D < 0){
+                throw new Vyjimky("D je záporný - rovince nemá řešení");
+            }else {
+                double x1 = (-bx + Math.sqrt(D)) / (2 * axx);
+                double x2 = (-bx - Math.sqrt(D)) / (2 * axx);
+                vysledky.add(x1);
+                vysledky.add(x2);
+            }
         }
-        return D;
-    }
-
-    public ArrayList vypoctiX(){
-        x1 = (-bx + Math.sqrt(D)) / (2 * axx);
-        x2 = (-bx - Math.sqrt(D)) / (2 * axx);
-        x12.add(x1);
-        x12.add(x2);
-        return x12;
+        return vysledky;
     }
 
 
-    public void vypisX12() {
-        System.out.println("x1 = " +x12.get(0));
-        System.out.println("x2 = " +x12.get(1));
+    public void vypisVysledky() {
+        for (int i = 0; i < vysledky.size(); i++) {
+            System.out.println(vysledky.get(i));
+        }
 
     }
 
@@ -83,7 +75,7 @@ public class KvadratickaRovniceClass {
 //-----
 
 
-
+/*
     public void vyres_cheat() throws Vyjimky{
         if (axx == 0) {
             if ((bx == 0) && (c == 0)) {
@@ -97,7 +89,7 @@ public class KvadratickaRovniceClass {
         }
 
         else {
-            D = ((bx * bx) - (4 * axx * c));
+            double D = ((bx * bx) - (4 * axx * c));
             if (D < 0) {
                 throw new Vyjimky("D je záporný - rovince nemá řešení");
             } else {
@@ -111,7 +103,7 @@ public class KvadratickaRovniceClass {
 
     }
 
-
+*/
 
 
 
