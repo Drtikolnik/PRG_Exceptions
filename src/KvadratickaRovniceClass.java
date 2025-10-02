@@ -24,6 +24,7 @@ public class KvadratickaRovniceClass {
     }
 
 
+
 //-----
 
 
@@ -69,44 +70,6 @@ public class KvadratickaRovniceClass {
         }
 
     }
-
-
-
-//-----
-
-
-/*
-    public void vyres_cheat() throws Vyjimky{
-        if (axx == 0) {
-            if ((bx == 0) && (c == 0)) {
-                throw new Vyjimky("Vše je rovno nule - Výsledek je nekonečno");
-            } else if (bx == 0) {
-                throw new Vyjimky("axx a bx jsou rovny nule - Rovnice nemá řešení");
-            } else {
-                double vysledek = (bx * (-1) / c);
-                System.out.println("Výsledek je: " + vysledek);
-            }
-        }
-
-        else {
-            double D = ((bx * bx) - (4 * axx * c));
-            if (D < 0) {
-                throw new Vyjimky("D je záporný - rovince nemá řešení");
-            } else {
-                x1 = (-bx + Math.sqrt(D)) / (2 * axx);
-                x2 = (-bx - Math.sqrt(D)) / (2 * axx);
-
-                System.out.println("x1 = " + x1);
-                System.out.println("x2 = " + x2);
-            }
-        }
-
-    }
-
-*/
-
-
-
 
 
 
